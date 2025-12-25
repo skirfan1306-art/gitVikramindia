@@ -88,7 +88,7 @@
                         <ul class="nav nav-sm flex-column">
                             <li class="nav-item">
                                 <a href="{{ route('admin.dashboard') }}" class="nav-link" data-key="t-analytics">
-                                    Dashboard </a>
+                                    Dashboard 1 </a>
                             </li>
                             <li class="nav-item">
                                 <a href="/" class="nav-link" data-key="t-crm"> Website </a>
