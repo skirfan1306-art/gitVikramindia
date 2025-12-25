@@ -1,0 +1,1 @@
+[03-Dec-2025 02:54:43 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Front\FrontController::addTask() in /home/rwhhbxot/tms.synergynexa.com/app/Http/Controllers/Front/FrontController.php on line 15
